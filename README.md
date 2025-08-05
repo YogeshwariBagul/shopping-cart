@@ -1,6 +1,5 @@
 # shopping-cart
 
-A brief description of your project.  
 This is a simple responsive organic shopping website built using HTML, CSS, and JavaScript.
 
 ---
